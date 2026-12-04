@@ -1,0 +1,7 @@
+[tool]
+id = "com.tyshi00.astraltrak"
+label = "Astraltrak"
+versionCode = 4
+versionName = "0.1.3"
+permissions = ["android.permission.INTERNET"]
+serverPackage = "com.lightos"
